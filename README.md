@@ -123,6 +123,7 @@ Happy coding!
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Tamilvendhan23/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Tamilvendhan23/Leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/Tamilvendhan23/Leetcode/tree/main/1980-find-unique-binary-string/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Tamilvendhan23/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2029-stone-game-ix](https://github.com/Tamilvendhan23/Leetcode/tree/main/2029-stone-game-ix/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Tamilvendhan23/Leetcode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
@@ -309,6 +310,7 @@ Happy coding!
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Tamilvendhan23/Leetcode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
 | [1914-cyclically-rotating-a-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Tamilvendhan23/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/2033-minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Tamilvendhan23/Leetcode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Tamilvendhan23/Leetcode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
@@ -928,6 +930,7 @@ Happy coding!
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/Tamilvendhan23/Leetcode/tree/main/1722-minimize-hamming-distance-after-swap-operations/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Tamilvendhan23/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tamilvendhan23/Leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Tamilvendhan23/Leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Tamilvendhan23/Leetcode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -975,6 +978,7 @@ Happy coding!
 | [1345-jump-game-iv](https://github.com/Tamilvendhan23/Leetcode/tree/main/1345-jump-game-iv/) | Hard |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/1391-check-if-there-is-a-valid-path-in-a-grid/) | Medium |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/Tamilvendhan23/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Tamilvendhan23/Leetcode/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/Tamilvendhan23/Leetcode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Tamilvendhan23/Leetcode/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
